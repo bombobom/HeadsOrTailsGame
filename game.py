@@ -2,6 +2,9 @@ import random
 headCounter = 0
 tailCounter = 0
 
+name = input("Who are you?\n")
+print("Hello, " + str(name) + "!")
+
 print("Tossing a coin...")
 for i in range(3):
     if random.randint(0, 1) == 0:
