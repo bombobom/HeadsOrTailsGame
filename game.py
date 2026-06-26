@@ -17,6 +17,6 @@ for i in range(3):
 print("Heads: " + str(headCounter) + ", Tails: " + str(tailCounter))
 
 if headCounter > tailCounter:
-    print("You won")
+    print(str(name) + " won!")
 else:
-    print("You lost")
+    print(str(name) + " lost!")
